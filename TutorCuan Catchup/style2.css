@@ -1,0 +1,26 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.potrait{
+    width: 100%;
+}
+
+.box{
+    margin: 5px;
+    overflow: hidden;
+    width: 95%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.landscape{
+    height: 100%;
+}
